@@ -1,0 +1,51 @@
+:root {
+	/* Brand colors */
+	--color-brand: #6495ed;
+	--color-brand-light: #a3bff5;
+	--color-brand-dark: #356bc7;
+
+	/* Dark theme */
+	--color-background: #090d18;
+	--color-surface: #131c2e;
+	--color-surface-hover: #1b2940;
+	--color-border: #293b59;
+
+	--color-text: #f0f4ff;
+	--color-text-secondary: #a3b2cc;
+	--color-accent: var(--color-brand);
+
+	/* Typography */
+	--font-primary: 'Inter Variable', sans-serif;
+	--font-heading: 'Outfit Variable', sans-serif;
+	/* Layout */
+	--container-width: 1200px;
+	--navbar-height: 80px;
+	--section-spacing: 120px;
+
+	/* Border radius */
+	--radius-sm: 8px;
+	--radius-md: 12px;
+	--radius-lg: 20px;
+	--radius-full: 9999px;
+
+	/* Transitions */
+	--transition-fast: 150ms ease;
+	--transition-normal: 300ms ease;
+	--transition-slow: 600ms ease;
+
+	color-scheme: dark;
+}
+
+/* Light theme */
+:root[data-theme='light'] {
+	--color-background: #f4f7ff;
+	--color-surface: #ffffff;
+	--color-surface-hover: #e8effc;
+	--color-border: #d4dff2;
+
+	--color-text: #182742;
+	--color-text-secondary: #536581;
+	--color-accent: var(--color-brand-dark);
+
+	color-scheme: light;
+}
