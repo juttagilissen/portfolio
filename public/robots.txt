@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://juttagilissen.vercel.app/sitemap.xml
