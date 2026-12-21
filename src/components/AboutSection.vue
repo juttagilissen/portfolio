@@ -30,7 +30,7 @@ const interests = [
           <div class="profile-frame">
             <img
               v-if="!imageError"
-              src="/images/profile.jpg"
+              src="/images/profile.webp"
               alt="Jutta Gilissen"
               loading="lazy"
               @error="imageError = true"
@@ -129,19 +129,29 @@ const interests = [
   aspect-ratio: 4 / 5;
   border-radius: var(--radius-lg);
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: 1px solid color-mix(
+    in srgb,
+    var(--color-accent) 35%,
+    transparent
+  );
+  box-shadow: 0 0 24px rgba(100, 149, 237, 0.08);
   overflow: hidden;
-  transition: border-color var(--transition-normal);
+  transition:
+    border-color var(--transition-normal),
+    box-shadow var(--transition-normal);
 }
 
 .profile-frame:hover {
   border-color: var(--color-accent);
+  box-shadow: 0 0 28px rgba(100, 149, 237, 0.15);
 }
 
 .profile-frame img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
+  transform: scale(1.08) translateY(-2%);
 }
 
 .profile-placeholder {
